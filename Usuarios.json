@@ -1,0 +1,27 @@
+{
+  "usuarios": [
+    {
+      "Nome": "Maria Oliveira",
+      "Idade": 25,
+      "Tipo": "Cliente",
+      "Cpf": 98765432100,
+      "Endereco": {
+        "Rua": "Rua B",
+        "Cidade": "Rio de Janeiro",
+        "Estado": "RJ"
+      }
+    },
+      {
+     "Nome": "Maria Oliveira",
+      "Idade": 25,
+      "Tipo": "Cliente",
+      "Cpf": 98765432190,
+      "Endereco": {
+        "Rua": "Rua B",
+        "Cidade": "Rio de Janeiro",
+        "Estado": "RJ"
+      }
+    }
+  ]
+}
+  
